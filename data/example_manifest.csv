@@ -1,0 +1,23 @@
+IlmnID,Name,EPICv1probeID,Rep_results_by_NAME,Rep_results_by_SEQUENCE,Rep_results_by_LOCATION
+cg00000029_TC21,cg00000029,cg00000029,,,
+cg00000109_TC21,cg00000109,cg00000109,,,
+cg00002033_TC11,cg00002033,cg00002033,Best sensitivity,Best sensitivity,Best sensitivity
+cg00002033_TC12,cg00002033,cg00002033,Best precision,Best precision,Best precision
+cg00002426_BC21,cg00002426,cg00002426,Best sensitivity,Best sensitivity,Best sensitivity
+cg00002426_BC22,cg00002426,cg00002426,Best precision,Best precision,Best precision
+cg01239200_BC21,cg01239200,cg01239200,Insufficient evidence,Best sensitivity,Insufficient evidence
+cg01239200_BC22,cg01239200,cg01239200,Insufficient evidence,Best precision by group mean,Insufficient evidence
+cg01239200_TC21,cg01239200,cg01239200,Insufficient evidence,,Insufficient evidence
+cg01341123_TC11,cg01341123,cg01341123,Best sensitivity,,Best sensitivity
+cg01341123_TC21,cg01341123,cg01341123,Inferior probe,Best sensitivity,Inferior probe
+cg01341123_TC22,cg01341123,cg01341123,Best precision,Best precision,Best precision
+cg02802904_TC11,cg02802904,cg02802904,Inferior probe,Best sensitivity,Inferior probe
+cg02802904_TC12,cg02802904,cg02802904,Best precision,Best precision,Best precision
+cg02802904_TC21,cg02802904,cg02802904,Best sensitivity,,Best sensitivity
+cg00039385_BC21,cg00039385,cg00039385,Insufficient evidence,Insufficient evidence,Insufficient evidence
+cg00039385_BC22,cg00039385,cg00039385,Insufficient evidence,Insufficient evidence,Insufficient evidence
+cg00051979_TC11,cg00051979,cg00051979,Best sensitivity,,Best sensitivity
+cg00051979_TC21,cg00051979,cg00051979,Best precision by group mean,,Best precision by group mean
+cg00161791_BC21,cg00161791,cg00161791,Insufficient evidence,Insufficient evidence,
+cg00161791_BC22,cg00161791,cg00161791,Insufficient evidence,Insufficient evidence,
+cg00161791_BC23,cg00161791,cg00161791,Insufficient evidence,Insufficient evidence,
